@@ -1,0 +1,165 @@
+@import "tailwindcss";
+@import "@fontsource-variable/plus-jakarta-sans";
+@plugin "daisyui";
+
+/*
+ * Tema Resmi RSU Avisena Cimahi untuk daisyUI 5
+ * Menggunakan palet logo RSU Avisena Cimahi:
+ * Primary: #00A99D (Teal)
+ * Secondary: #1B5299 (Dark Blue)
+ * Accent: #F7941D (Orange)
+ * Neutral: #58595B (Dark Grey)
+ */
+@plugin "daisyui/theme" {
+  name: "avisena";
+  default: true;
+  prefersdark: false;
+  color-scheme: light;
+
+  --color-base-100: #ffffff;
+  --color-base-200: #f9fafb;
+  --color-base-300: #f3f4f6;
+  --color-base-content: #58595b;
+
+  --color-primary: #00a99d;
+  --color-primary-content: #ffffff;
+
+  --color-secondary: #1b5299;
+  --color-secondary-content: #ffffff;
+
+  --color-accent: #f7941d;
+  --color-accent-content: #ffffff;
+
+  --color-neutral: #58595b;
+  --color-neutral-content: #ffffff;
+
+  --color-info: #3a6db4;
+  --color-info-content: #ffffff;
+
+  --color-success: #10b981;
+  --color-success-content: #ffffff;
+
+  --color-warning: #f7941d;
+  --color-warning-content: #ffffff;
+
+  --color-error: #ef4444;
+  --color-error-content: #ffffff;
+
+  --radius-selector: 1rem;
+  --radius-field: 0.75rem;
+  --radius-box: 1rem;
+
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 1;
+  --noise: 0;
+}
+
+@theme {
+  --font-sans: "Plus Jakarta Sans Variable", ui-sans-serif, system-ui, sans-serif;
+
+  /* Primary · Teal (kurva kiri logo) */
+  --color-primary-50: #e6f7f6;
+  --color-primary-100: #c2edea;
+  --color-primary-200: #8fddd7;
+  --color-primary-300: #4fc9c0;
+  --color-primary-400: #1fb8ad;
+  --color-primary-500: #00a99d;
+  --color-primary-600: #008f85;
+  --color-primary-700: #00746c;
+  --color-primary-800: #005a54;
+  --color-primary-900: #00403c;
+
+  /* Secondary · Dark Blue (oval atas) */
+  --color-secondary-50: #eaf0f8;
+  --color-secondary-100: #ccdaee;
+  --color-secondary-200: #9ab5dd;
+  --color-secondary-300: #6890cb;
+  --color-secondary-400: #3a6db4;
+  --color-secondary-500: #1b5299;
+  --color-secondary-600: #174684;
+  --color-secondary-700: #13396c;
+  --color-secondary-800: #0f2d55;
+  --color-secondary-900: #0a203d;
+
+  /* Accent · Orange (oval bawah) */
+  --color-accent-50: #fef4e8;
+  --color-accent-100: #fde3c4;
+  --color-accent-200: #fbc98a;
+  --color-accent-300: #f9af50;
+  --color-accent-400: #f8a133;
+  --color-accent-500: #f7941d;
+  --color-accent-600: #db7c08;
+  --color-accent-700: #ad6206;
+  --color-accent-800: #7f4804;
+  --color-accent-900: #522e03;
+
+  /* Neutral · Dark Grey */
+  --color-ink: #58595b;
+  --color-ink-muted: #7c7d80;
+  --color-surface: #f9fafb;
+  --color-line: #e7e9ec;
+
+  --shadow-card: 0 1px 2px rgb(16 24 40 / 0.04), 0 1px 3px rgb(16 24 40 / 0.06);
+  --shadow-pop: 0 12px 32px -8px rgb(15 45 85 / 0.18), 0 4px 8px -4px rgb(15 45 85 / 0.08);
+
+  --animate-fade-in: fade-in 180ms ease-out;
+  --animate-pop-in: pop-in 200ms cubic-bezier(0.16, 1, 0.3, 1);
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes pop-in {
+    from {
+      opacity: 0;
+      transform: translateY(6px) scale(0.98);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    @apply bg-surface text-ink;
+  }
+  ::selection {
+    @apply bg-primary-100 text-primary-900;
+  }
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  input[type="number"] {
+    -moz-appearance: textfield;
+  }
+}
+
+@utility tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm 12mm;
+  }
+  body {
+    background: white;
+  }
+  .no-print {
+    display: none !important;
+  }
+}

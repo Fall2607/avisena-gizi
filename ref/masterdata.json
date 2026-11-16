@@ -1,0 +1,808 @@
+{
+    "Sayur": [
+        {
+            "No": 1,
+            "PRODUK": "Bawang Bombay",
+            "UNIT": "Kg",
+            "HARGA": 26500
+        },
+        {
+            "No": 2,
+            "PRODUK": "Bawang Daun ",
+            "UNIT": "Kg",
+            "HARGA": 20000
+        },
+        {
+            "No": 3,
+            "PRODUK": "Bawang Merah",
+            "UNIT": "Kg",
+            "HARGA": 27500
+        },
+        {
+            "No": 4,
+            "PRODUK": "Bawang Putih",
+            "UNIT": "Kg",
+            "HARGA": 33500
+        },
+        {
+            "No": 5,
+            "PRODUK": "Bawang Sumenep",
+            "UNIT": "Kg",
+            "HARGA": 34500
+        },
+        {
+            "No": 6,
+            "PRODUK": "Bayam Hijau",
+            "UNIT": "IKAT",
+            "HARGA": 6000
+        },
+        {
+            "No": 7,
+            "PRODUK": "Brokoli BERSIH",
+            "UNIT": "Kg",
+            "HARGA": 43500
+        },
+        {
+            "No": 8,
+            "PRODUK": "Buncis",
+            "UNIT": "Kg",
+            "HARGA": 20500
+        },
+        {
+            "No": 9,
+            "PRODUK": "Bunga Kol BERSIH",
+            "UNIT": "Kg",
+            "HARGA": 26500
+        },
+        {
+            "No": 10,
+            "PRODUK": "Cabe Gendot",
+            "UNIT": "Kg",
+            "HARGA": 36000
+        },
+        {
+            "No": 11,
+            "PRODUK": "Cabe Hijau TW",
+            "UNIT": "Kg",
+            "HARGA": 38500
+        },
+        {
+            "No": 12,
+            "PRODUK": "Cabe Hijau TW Petik",
+            "UNIT": "Kg",
+            "HARGA": 0
+        },
+        {
+            "No": 13,
+            "PRODUK": "Cabe Merah Keriting",
+            "UNIT": "Kg",
+            "HARGA": 75000
+        },
+        {
+            "No": 14,
+            "PRODUK": "Cabe Merah Keriting Petik",
+            "UNIT": "Kg",
+            "HARGA": 0
+        },
+        {
+            "No": 15,
+            "PRODUK": "Cabe Merah Tanjung",
+            "UNIT": "Kg",
+            "HARGA": 66500
+        },
+        {
+            "No": 16,
+            "PRODUK": "Cabe Merah Tanjung Petik",
+            "UNIT": "Kg",
+            "HARGA": 0
+        },
+        {
+            "No": 17,
+            "PRODUK": "Cabe Merah TW",
+            "UNIT": "Kg",
+            "HARGA": 67500
+        },
+        {
+            "No": 18,
+            "PRODUK": "Cabe Merah TW Petik",
+            "UNIT": "Kg",
+            "HARGA": 0
+        },
+        {
+            "No": 19,
+            "PRODUK": "Cabe Rawit Hijau",
+            "UNIT": "Kg",
+            "HARGA": 57500
+        },
+        {
+            "No": 20,
+            "PRODUK": "Cabe Rawit Hijau Petik",
+            "UNIT": "Kg",
+            "HARGA": 0
+        },
+        {
+            "No": 21,
+            "PRODUK": "Cabe Rawit Merah",
+            "UNIT": "Kg",
+            "HARGA": 63500
+        },
+        {
+            "No": 22,
+            "PRODUK": "Cabe Rawit Merah Petik",
+            "UNIT": "Kg",
+            "HARGA": 0
+        },
+        {
+            "No": 23,
+            "PRODUK": "Caisin/ Sosin",
+            "UNIT": "Kg",
+            "HARGA": 9500
+        },
+        {
+            "No": 24,
+            "PRODUK": "Daun Jeruk",
+            "UNIT": "kg",
+            "HARGA": 48500
+        },
+        {
+            "No": 25,
+            "PRODUK": "Daun Kemangi",
+            "UNIT": "ikat",
+            "HARGA": 2500
+        },
+        {
+            "No": 26,
+            "PRODUK": "Daun Melinjo",
+            "UNIT": "kg",
+            "HARGA": 25000
+        },
+        {
+            "No": 27,
+            "PRODUK": "Daun Pandan",
+            "UNIT": "ikat",
+            "HARGA": 3000
+        },
+        {
+            "No": 28,
+            "PRODUK": "Daun Pepaya",
+            "UNIT": "Ikat",
+            "HARGA": 4000
+        },
+        {
+            "No": 29,
+            "PRODUK": "Daun Pisang",
+            "UNIT": "10 lbr",
+            "HARGA": 13000
+        },
+        {
+            "No": 30,
+            "PRODUK": "Daun Pisang",
+            "UNIT": "Kg",
+            "HARGA": 0
+        },
+        {
+            "No": 31,
+            "PRODUK": "Daun Salam",
+            "UNIT": "ikat",
+            "HARGA": 750
+        },
+        {
+            "No": 32,
+            "PRODUK": "Daun Singkong",
+            "UNIT": "ikat",
+            "HARGA": 3000
+        },
+        {
+            "No": 33,
+            "PRODUK": "Jagung Manis",
+            "UNIT": "Kg",
+            "HARGA": 15000
+        },
+        {
+            "No": 34,
+            "PRODUK": "Jagung Semi",
+            "UNIT": "Kg",
+            "HARGA": 36000
+        },
+        {
+            "No": 35,
+            "PRODUK": "Jahe Gajah",
+            "UNIT": "Kg",
+            "HARGA": 25500
+        },
+        {
+            "No": 36,
+            "PRODUK": "Jamur champignon",
+            "UNIT": "Kg",
+            "HARGA": 48000
+        },
+        {
+            "No": 37,
+            "PRODUK": "Jamur Kuping Basah",
+            "UNIT": "Kg",
+            "HARGA": 22500
+        },
+        {
+            "No": 38,
+            "PRODUK": "Jamur Merang",
+            "UNIT": "Kg",
+            "HARGA": 56500
+        },
+        {
+            "No": 39,
+            "PRODUK": "Jamur Tiram",
+            "UNIT": "Kg",
+            "HARGA": 27500
+        },
+        {
+            "No": 40,
+            "PRODUK": "Jeruk Lemon",
+            "UNIT": "Kg",
+            "HARGA": 27500
+        },
+        {
+            "No": 41,
+            "PRODUK": "Jeruk Nipis",
+            "UNIT": "Kg",
+            "HARGA": 28500
+        },
+        {
+            "No": 42,
+            "PRODUK": "Jeruk Peres",
+            "UNIT": "Kg",
+            "HARGA": 17500
+        },
+        {
+            "No": 43,
+            "PRODUK": "Jeruk Purut/Limo ",
+            "UNIT": "Kg",
+            "HARGA": 28000
+        },
+        {
+            "No": 44,
+            "PRODUK": "Kacang Endul",
+            "UNIT": "Kg",
+            "HARGA": 28500
+        },
+        {
+            "No": 45,
+            "PRODUK": "Kacang Hijau",
+            "UNIT": "Kg",
+            "HARGA": 33500
+        },
+        {
+            "No": 46,
+            "PRODUK": "Kacang Kedelai",
+            "UNIT": "Kg",
+            "HARGA": 19500
+        },
+        {
+            "No": 47,
+            "PRODUK": "Kacang Merah",
+            "UNIT": "Kg",
+            "HARGA": 27500
+        },
+        {
+            "No": 48,
+            "PRODUK": "Kacang Panjang",
+            "UNIT": "Kg",
+            "HARGA": 13000
+        },
+        {
+            "No": 49,
+            "PRODUK": "Kangkung Darat",
+            "UNIT": "ikat",
+            "HARGA": 3000
+        },
+        {
+            "No": 50,
+            "PRODUK": "Kelapa Parut",
+            "UNIT": "Kg",
+            "HARGA": 26500
+        },
+        {
+            "No": 51,
+            "PRODUK": "Kencur",
+            "UNIT": "Kg",
+            "HARGA": 53500
+        },
+        {
+            "No": 52,
+            "PRODUK": "Kentang",
+            "UNIT": "Kg",
+            "HARGA": 16500
+        },
+        {
+            "No": 53,
+            "PRODUK": "Kiciwis",
+            "UNIT": "Kg",
+            "HARGA": 13500
+        },
+        {
+            "No": 54,
+            "PRODUK": "Kol Merah",
+            "UNIT": "Kg",
+            "HARGA": 48500
+        },
+        {
+            "No": 55,
+            "PRODUK": "Kol Putih",
+            "UNIT": "Kg",
+            "HARGA": 9000
+        },
+        {
+            "No": 56,
+            "PRODUK": "Kucai",
+            "UNIT": "Kg",
+            "HARGA": 22500
+        },
+        {
+            "No": 57,
+            "PRODUK": "Kunyit",
+            "UNIT": "Kg",
+            "HARGA": 24500
+        },
+        {
+            "No": 58,
+            "PRODUK": "Labu Siam Besar DN",
+            "UNIT": "kg",
+            "HARGA": 18000
+        },
+        {
+            "No": 59,
+            "PRODUK": "Labu Siam Kecil",
+            "UNIT": "Kg",
+            "HARGA": 20500
+        },
+        {
+            "No": 60,
+            "PRODUK": "Lengkuas",
+            "UNIT": "Kg",
+            "HARGA": 14500
+        },
+        {
+            "No": 61,
+            "PRODUK": "Lettuce Endive",
+            "UNIT": "Kg",
+            "HARGA": 45000
+        },
+        {
+            "No": 62,
+            "PRODUK": "Lettuce Iceberg",
+            "UNIT": "Kg",
+            "HARGA": 30000
+        },
+        {
+            "No": 63,
+            "PRODUK": "Lettuce Lolorossa",
+            "UNIT": "Kg",
+            "HARGA": 47500
+        },
+        {
+            "No": 64,
+            "PRODUK": "Lettuce Romaine",
+            "UNIT": "Kg",
+            "HARGA": 29000
+        },
+        {
+            "No": 65,
+            "PRODUK": "Leunca",
+            "UNIT": "Kg",
+            "HARGA": 13000
+        },
+        {
+            "No": 66,
+            "PRODUK": "Lobak",
+            "UNIT": "Kg",
+            "HARGA": 13000
+        },
+        {
+            "No": 67,
+            "PRODUK": "Lobak Merah",
+            "UNIT": "Kg",
+            "HARGA": 38500
+        },
+        {
+            "No": 68,
+            "PRODUK": "Mentimun",
+            "UNIT": "Kg",
+            "HARGA": 7500
+        },
+        {
+            "No": 69,
+            "PRODUK": "Nangka Muda",
+            "UNIT": "Kg",
+            "HARGA": 13000
+        },
+        {
+            "No": 70,
+            "PRODUK": "Pakcoy",
+            "UNIT": "Kg",
+            "HARGA": 11750
+        },
+        {
+            "No": 71,
+            "PRODUK": "Pakcoy Baby",
+            "UNIT": "Kg",
+            "HARGA": 12500
+        },
+        {
+            "No": 72,
+            "PRODUK": "Paprika Hijau",
+            "UNIT": "Kg",
+            "HARGA": 38500
+        },
+        {
+            "No": 73,
+            "PRODUK": "Paprika Kuning",
+            "UNIT": "Kg",
+            "HARGA": 48500
+        },
+        {
+            "No": 74,
+            "PRODUK": "Paprika Merah",
+            "UNIT": "Kg",
+            "HARGA": 44500
+        },
+        {
+            "No": 75,
+            "PRODUK": "Pare Hijau",
+            "UNIT": "Kg",
+            "HARGA": 14500
+        },
+        {
+            "No": 76,
+            "PRODUK": "Pare Putih",
+            "UNIT": "Kg",
+            "HARGA": 14500
+        },
+        {
+            "No": 77,
+            "PRODUK": "Parsley",
+            "UNIT": "Kg",
+            "HARGA": 40000
+        },
+        {
+            "No": 78,
+            "PRODUK": "Pete",
+            "UNIT": "Ppn",
+            "HARGA": 5750
+        },
+        {
+            "No": 79,
+            "PRODUK": "Sawi Putih/Petcay",
+            "UNIT": "Kg",
+            "HARGA": 12500
+        },
+        {
+            "No": 80,
+            "PRODUK": "Selada Air",
+            "UNIT": "ikat",
+            "HARGA": 2500
+        },
+        {
+            "No": 81,
+            "PRODUK": "Selada Bokor",
+            "UNIT": "Kg",
+            "HARGA": 21500
+        },
+        {
+            "No": 82,
+            "PRODUK": "Seledri",
+            "UNIT": "Kg",
+            "HARGA": 29000
+        },
+        {
+            "No": 83,
+            "PRODUK": "Terung bulat",
+            "UNIT": "Kg",
+            "HARGA": 12500
+        },
+        {
+            "No": 84,
+            "PRODUK": "Terung Ungu",
+            "UNIT": "Kg",
+            "HARGA": 11000
+        },
+        {
+            "No": 85,
+            "PRODUK": "Tespong",
+            "UNIT": "ikat",
+            "HARGA": 3500
+        },
+        {
+            "No": 86,
+            "PRODUK": "Tomat cherry",
+            "UNIT": "Kg",
+            "HARGA": 38500
+        },
+        {
+            "No": 87,
+            "PRODUK": "Tomat Hijau",
+            "UNIT": "Kg",
+            "HARGA": 12000
+        },
+        {
+            "No": 88,
+            "PRODUK": "Tomat merah",
+            "UNIT": "Kg",
+            "HARGA": 15500
+        },
+        {
+            "No": 89,
+            "PRODUK": "Touge Panjang",
+            "UNIT": "Kg",
+            "HARGA": 11500
+        },
+        {
+            "No": 90,
+            "PRODUK": "Touge Pendek",
+            "UNIT": "Kg",
+            "HARGA": 26000
+        },
+        {
+            "No": 91,
+            "PRODUK": "Wortel",
+            "UNIT": "Kg",
+            "HARGA": 17500
+        },
+        {
+            "No": 92,
+            "PRODUK": "Zuchini",
+            "UNIT": "Kg",
+            "HARGA": 18500
+        }
+    ],
+    "Buah": [
+        {
+            "No": 1,
+            "PRODUK": "Alpukat",
+            "UNIT": "Kg",
+            "HARGA": 26500
+        },
+        {
+            "No": 2,
+            "PRODUK": "Anggur Import Merah",
+            "UNIT": "Kg",
+            "HARGA": 58500
+        },
+        {
+            "No": 3,
+            "PRODUK": "Apel Malang",
+            "UNIT": "Kg",
+            "HARGA": 0
+        },
+        {
+            "No": 4,
+            "PRODUK": "Apel FUJI",
+            "UNIT": "Kg",
+            "HARGA": 47500
+        },
+        {
+            "No": 5,
+            "PRODUK": "Belimbing",
+            "UNIT": "Kg",
+            "HARGA": 17500
+        },
+        {
+            "No": 6,
+            "PRODUK": "Bengkuang",
+            "UNIT": "Kg",
+            "HARGA": 15000
+        },
+        {
+            "No": 7,
+            "PRODUK": "Jeruk Medan",
+            "UNIT": "Kg",
+            "HARGA": 31500
+        },
+        {
+            "No": 8,
+            "PRODUK": "Jeruk Peras",
+            "UNIT": "Kg",
+            "HARGA": 17500
+        },
+        {
+            "No": 9,
+            "PRODUK": "Kedondong",
+            "UNIT": "Kg",
+            "HARGA": 0
+        },
+        {
+            "No": 10,
+            "PRODUK": "Kelapa Muda",
+            "UNIT": "Kg",
+            "HARGA": 42500
+        },
+        {
+            "No": 11,
+            "PRODUK": "Mangga Harumanis",
+            "UNIT": "Kg",
+            "HARGA": 19000
+        },
+        {
+            "No": 12,
+            "PRODUK": "Mangga kaweni",
+            "UNIT": "Kg",
+            "HARGA": 17500
+        },
+        {
+            "No": 13,
+            "PRODUK": "Melon",
+            "UNIT": "Kg",
+            "HARGA": 13750
+        },
+        {
+            "No": 14,
+            "PRODUK": "Nanas",
+            "UNIT": "Kg",
+            "HARGA": 13500
+        },
+        {
+            "No": 15,
+            "PRODUK": "Nanas subang",
+            "UNIT": "Kg",
+            "HARGA": 17500
+        },
+        {
+            "No": 16,
+            "PRODUK": "Pear Kuning",
+            "UNIT": "Kg",
+            "HARGA": 33500
+        },
+        {
+            "No": 17,
+            "PRODUK": "Pepaya california",
+            "UNIT": "Kg",
+            "HARGA": 17250
+        },
+        {
+            "No": 18,
+            "PRODUK": "Pisang Ambon",
+            "UNIT": "Kg",
+            "HARGA": 12500
+        },
+        {
+            "No": 19,
+            "PRODUK": "Pisang kepok",
+            "UNIT": "Kg",
+            "HARGA": 12000
+        },
+        {
+            "No": 20,
+            "PRODUK": "Pisang cavendish",
+            "UNIT": "Kg",
+            "HARGA": 28000
+        },
+        {
+            "No": 21,
+            "PRODUK": "Pisang Nangka",
+            "UNIT": "Kg",
+            "HARGA": 11000
+        },
+        {
+            "No": 22,
+            "PRODUK": "Pisang Muli",
+            "UNIT": "Kg",
+            "HARGA": 8500
+        },
+        {
+            "No": 23,
+            "PRODUK": "Pisang Tanduk",
+            "UNIT": "Kg",
+            "HARGA": 17000
+        },
+        {
+            "No": 24,
+            "PRODUK": "Salak Pondoh",
+            "UNIT": "Kg",
+            "HARGA": 15000
+        },
+        {
+            "No": 25,
+            "PRODUK": "Semangka merah",
+            "UNIT": "Kg",
+            "HARGA": 11750
+        },
+        {
+            "No": 26,
+            "PRODUK": "Sirsak",
+            "UNIT": "Kg",
+            "HARGA": 16000
+        },
+        {
+            "No": 27,
+            "PRODUK": "Strawberry",
+            "UNIT": "kg",
+            "HARGA": 48500
+        }
+    ],
+    "Hewani": [
+        {
+            "No": 1,
+            "PRODUK": "Tulang Iga (Ribs)",
+            "UNIT": "kg",
+            "HARGA": 119500
+        },
+        {
+            "No": 2,
+            "PRODUK": "Daging Iga",
+            "UNIT": "kg",
+            "HARGA": 131500
+        },
+        {
+            "No": 3,
+            "PRODUK": "Buntut Ring Super",
+            "UNIT": "kg",
+            "HARGA": 158500
+        },
+        {
+            "No": 4,
+            "PRODUK": "Daging Paha Super non Fat",
+            "UNIT": "kg",
+            "HARGA": 139750
+        },
+        {
+            "No": 5,
+            "PRODUK": "Hati Sapi",
+            "UNIT": "kg",
+            "HARGA": 76500
+        },
+        {
+            "No": 6,
+            "PRODUK": "Paru",
+            "UNIT": "kg",
+            "HARGA": 78500
+        },
+        {
+            "No": 7,
+            "PRODUK": "Balung ",
+            "UNIT": "batang",
+            "HARGA": 27500
+        },
+        {
+            "No": 8,
+            "PRODUK": "Kulit Tebal",
+            "UNIT": "kg",
+            "HARGA": 31500
+        },
+        {
+            "No": 9,
+            "PRODUK": "Ayam Broiler",
+            "UNIT": "kg",
+            "HARGA": 43500
+        },
+        {
+            "No": 10,
+            "PRODUK": "Paha Pentul",
+            "UNIT": "kg",
+            "HARGA": 43500
+        },
+        {
+            "No": 11,
+            "PRODUK": "Hati Ampela Bersih Besar",
+            "UNIT": "pcs",
+            "HARGA": 3500
+        }
+    ],
+    "Lain Lain": [
+        {
+            "No": 1,
+            "PRODUK": "Tahu ",
+            "UNIT": "pcs",
+            "HARGA": 950
+        },
+        {
+            "No": 2,
+            "PRODUK": "Tempe 1kg",
+            "UNIT": "papan",
+            "HARGA": 12000
+        },
+        {
+            "No": 3,
+            "PRODUK": "Telur",
+            "UNIT": "kg",
+            "HARGA": 29250
+        }
+    ]
+}

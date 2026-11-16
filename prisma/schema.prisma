@@ -1,0 +1,144 @@
+// Sistem Kontrol Belanja Dapur Gizi RSU Avisena Cimahi
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ─────────────────────────────────────────────
+// MASTER DATA
+// ─────────────────────────────────────────────
+
+model Kategori {
+  id_kategori   Int            @id @default(autoincrement())
+  nama_kategori String         @unique
+  deskripsi     String?
+  bahanMakanan  BahanMakanan[]
+}
+
+model Satuan {
+  id_satuan    Int            @id @default(autoincrement())
+  nama_satuan  String         @unique
+  bahanMakanan BahanMakanan[]
+}
+
+model BahanMakanan {
+  id_bahan     Int      @id @default(autoincrement())
+  kode_bahan   String?  @unique
+  nama_bahan   String
+  id_kategori  Int
+  id_satuan    Int
+  /// Harga standar yang berlaku saat ini. Perubahan dicatat di RiwayatHarga.
+  harga_awal   Decimal  @db.Decimal(12, 2)
+  status_aktif Boolean  @default(true)
+  created_at   DateTime @default(now())
+  updated_at   DateTime @updatedAt
+
+  kategori     Kategori       @relation(fields: [id_kategori], references: [id_kategori])
+  satuan       Satuan         @relation(fields: [id_satuan], references: [id_satuan])
+  itemBelanja  ItemBelanja[]
+  riwayatHarga RiwayatHarga[]
+
+  @@index([id_kategori])
+  @@index([nama_bahan])
+}
+
+model Supplier {
+  id_supplier   Int       @id @default(autoincrement())
+  nama_supplier String    @unique
+  kontak        String?
+  alamat        String?
+  status_aktif  Boolean   @default(true)
+  created_at    DateTime  @default(now())
+  updated_at    DateTime  @updatedAt
+  belanja       Belanja[]
+}
+
+// ─────────────────────────────────────────────
+// TRANSAKSI BELANJA
+// ─────────────────────────────────────────────
+
+/// Header nota belanja
+model Belanja {
+  id_belanja  Int      @id @default(autoincrement())
+  no_nota     String?
+  tanggal     DateTime @db.Date
+  id_supplier Int
+  catatan     String?
+  foto_nota   String?
+  /// Total dihitung server dari seluruh item
+  total       Decimal  @db.Decimal(14, 2)
+  dibuat_oleh String
+  created_at  DateTime @default(now())
+  updated_at  DateTime @updatedAt
+
+  supplier     Supplier       @relation(fields: [id_supplier], references: [id_supplier])
+  items        ItemBelanja[]
+  riwayatHarga RiwayatHarga[]
+
+  @@index([tanggal])
+  @@index([id_supplier])
+}
+
+/// Baris item pada nota belanja
+model ItemBelanja {
+  id_item       Int     @id @default(autoincrement())
+  id_belanja    Int
+  id_bahan      Int
+  qty           Decimal @db.Decimal(12, 2)
+  /// Harga aktual per satuan saat belanja
+  harga_satuan  Decimal @db.Decimal(12, 2)
+  /// Snapshot harga standar saat transaksi dicatat (untuk analisa selisih)
+  harga_standar Decimal @db.Decimal(12, 2)
+  subtotal      Decimal @db.Decimal(14, 2)
+
+  belanja Belanja      @relation(fields: [id_belanja], references: [id_belanja], onDelete: Cascade)
+  bahan   BahanMakanan @relation(fields: [id_bahan], references: [id_bahan])
+
+  @@index([id_belanja])
+  @@index([id_bahan])
+}
+
+enum SumberHarga {
+  AWAL
+  MANUAL
+  BELANJA
+}
+
+/// Jejak setiap perubahan harga standar bahan makanan
+model RiwayatHarga {
+  id_riwayat  Int         @id @default(autoincrement())
+  id_bahan    Int
+  harga_lama  Decimal?    @db.Decimal(12, 2)
+  harga_baru  Decimal     @db.Decimal(12, 2)
+  sumber      SumberHarga
+  id_belanja  Int?
+  keterangan  String?
+  dibuat_oleh String
+  berlaku_at  DateTime    @default(now())
+
+  bahan   BahanMakanan @relation(fields: [id_bahan], references: [id_bahan], onDelete: Cascade)
+  belanja Belanja?     @relation(fields: [id_belanja], references: [id_belanja], onDelete: SetNull)
+
+  @@index([id_bahan, berlaku_at])
+}
+
+// ─────────────────────────────────────────────
+// ANGGARAN
+// ─────────────────────────────────────────────
+
+model Anggaran {
+  id_anggaran Int      @id @default(autoincrement())
+  tahun       Int
+  bulan       Int
+  nominal     Decimal  @db.Decimal(14, 2)
+  catatan     String?
+  updated_at  DateTime @updatedAt
+
+  @@unique([tahun, bulan])
+}
+
