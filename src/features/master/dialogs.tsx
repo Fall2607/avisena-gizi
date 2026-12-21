@@ -125,6 +125,7 @@ export type BahanInitial = {
   id_kategori: number;
   id_satuan: number;
   harga_awal: number;
+  porsi: number | null;
 };
 
 export function BahanDialog(props: Mode & { initial?: BahanInitial; kategori: Option[]; satuan: Option[] }) {
@@ -183,12 +184,31 @@ export function BahanDialog(props: Mode & { initial?: BahanInitial; kategori: Op
               className="tabular"
             />
           </Field>
+          <Field
+            label="Porsi per satuan"
+            htmlFor="porsi"
+            hint="Opsional · jumlah porsi dalam 1 satuan"
+            error={errors?.porsi}
+          >
+            <Input
+              id="porsi"
+              name="porsi"
+              type="number"
+              inputMode="decimal"
+              min={0.01}
+              step="any"
+              placeholder="cth. 10"
+              defaultValue={props.initial?.porsi ?? ""}
+              className="tabular"
+            />
+          </Field>
           {edit && (
             <Field
               label="Alasan perubahan harga"
               htmlFor="keterangan_harga"
               hint="Diisi bila harga standar diubah"
               error={errors?.keterangan_harga}
+              className="sm:col-span-2"
             >
               <Input id="keterangan_harga" name="keterangan_harga" placeholder="cth. Penyesuaian harga pasar" />
             </Field>

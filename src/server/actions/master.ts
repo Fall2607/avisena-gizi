@@ -157,12 +157,14 @@ export async function saveBahan(_prev: ActionState, formData: FormData): Promise
       "id_kategori",
       "id_satuan",
       "harga_awal",
+      "porsi",
       "keterangan_harga",
     ]),
   );
   if (!parsed.success) return validationFailure(parsed.error);
-  const { id, keterangan_harga, harga_awal, ...data } = parsed.data;
+  const { id, keterangan_harga, harga_awal, porsi, ...data } = parsed.data;
   const harga = new Prisma.Decimal(harga_awal.toFixed(2));
+  const porsiDec = porsi != null ? new Prisma.Decimal(porsi.toFixed(2)) : null;
   const actor = guard.session.nama;
 
   try {
@@ -171,7 +173,7 @@ export async function saveBahan(_prev: ActionState, formData: FormData): Promise
         const current = await tx.bahanMakanan.findUniqueOrThrow({ where: { id_bahan: id } });
         await tx.bahanMakanan.update({
           where: { id_bahan: id },
-          data: { ...data, kode_bahan: data.kode_bahan ?? null, harga_awal: harga },
+          data: { ...data, kode_bahan: data.kode_bahan ?? null, harga_awal: harga, porsi: porsiDec },
         });
         if (toNum(current.harga_awal) !== harga_awal) {
           await tx.riwayatHarga.create({
@@ -192,6 +194,7 @@ export async function saveBahan(_prev: ActionState, formData: FormData): Promise
           ...data,
           kode_bahan: data.kode_bahan ?? null,
           harga_awal: harga,
+          porsi: porsiDec,
           riwayatHarga: {
             create: { harga_baru: harga, sumber: "AWAL", keterangan: "Harga standar awal", dibuat_oleh: actor },
           },

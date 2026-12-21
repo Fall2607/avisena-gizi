@@ -36,6 +36,11 @@ export const bahanSchema = z.object({
   id_kategori: z.coerce.number({ error: "Pilih kategori" }).int().positive("Pilih kategori"),
   id_satuan: z.coerce.number({ error: "Pilih satuan" }).int().positive("Pilih satuan"),
   harga_awal: money("Harga standar"),
+  porsi: z.coerce
+    .number({ error: "Porsi harus berupa angka" })
+    .positive("Porsi harus lebih dari 0")
+    .max(1_000_000, "Porsi terlalu besar")
+    .optional(),
   keterangan_harga: optionalText(200),
 });
 

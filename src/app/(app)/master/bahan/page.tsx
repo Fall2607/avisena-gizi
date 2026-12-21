@@ -9,7 +9,7 @@ import { Table, TableWrap, TD, TH, THead, TR } from "@/components/ui/table";
 import { SearchInput, UrlSelect } from "@/components/ui/url-filters";
 import { BahanDialog, StatusToggle } from "@/features/master/dialogs";
 import { RiwayatHargaModal } from "@/features/master/riwayat-modal";
-import { formatRupiah } from "@/lib/format";
+import { formatNumber, formatRupiah } from "@/lib/format";
 import { isAdmin, requireSession } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
 import { toNum } from "@/lib/utils";
@@ -129,6 +129,7 @@ export default async function BahanPage({ searchParams }: Props) {
                   <TH>Nama Bahan</TH>
                   <TH>Kategori</TH>
                   <TH>Satuan</TH>
+                  <TH className="text-right">Porsi / Satuan</TH>
                   <TH className="text-right tabular font-bold text-secondary-900">
                     Harga Standar
                   </TH>
@@ -139,6 +140,7 @@ export default async function BahanPage({ searchParams }: Props) {
               <tbody>
                 {bahanList.map((b) => {
                   const hargaNum = toNum(b.harga_awal);
+                  const porsiNum = b.porsi ? toNum(b.porsi) : null;
                   return (
                     <TR key={b.id_bahan} className={!b.status_aktif ? "opacity-60" : undefined}>
                       <TD className="font-mono text-xs text-ink-muted">{b.kode_bahan || "—"}</TD>
@@ -147,6 +149,9 @@ export default async function BahanPage({ searchParams }: Props) {
                         <Badge tone="secondary">{b.kategori.nama_kategori}</Badge>
                       </TD>
                       <TD className="text-xs text-ink">{b.satuan.nama_satuan}</TD>
+                      <TD className="text-right tabular text-xs text-ink">
+                        {porsiNum !== null ? `${formatNumber(porsiNum)} porsi` : "—"}
+                      </TD>
                       <TD className="text-right tabular font-bold text-secondary-900">
                         {formatRupiah(hargaNum)}
                       </TD>
@@ -180,6 +185,7 @@ export default async function BahanPage({ searchParams }: Props) {
                                   id_kategori: b.id_kategori,
                                   id_satuan: b.id_satuan,
                                   harga_awal: hargaNum,
+                                  porsi: porsiNum,
                                 }}
                                 kategori={kategoriList.map((k) => ({ id: k.id_kategori, nama: k.nama_kategori }))}
                                 satuan={satuanList.map((s) => ({ id: s.id_satuan, nama: s.nama_satuan }))}
